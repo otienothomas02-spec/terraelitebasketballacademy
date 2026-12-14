@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terra Elite Basketball Academy is a community-driven youth basketball development initiative in Kisumu, Kenya. Developing talent. Building champions.">
+  <meta name="theme-color" content="#09090d">
+  <title>Terra Elite Basketball Academy | Kisumu, Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#09090d;--panel:#121219;--panel2:#191922;--pink:#ff4f9a;--pink2:#ff82b7;--white:#f8f7fa;--muted:#b6b2bf;--line:#2b2933;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topline{height:4px;background:linear-gradient(90deg,var(--pink),#8b2cff,var(--pink2))}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,13,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.mark{width:42px;height:42px;border:2px solid var(--pink);border-radius:50%;display:grid;place-items:center;color:var(--pink);font-family:"Barlow Condensed";font-size:21px;font-weight:900}
+    .brand-logo{width:58px;height:58px;object-fit:contain;display:block;flex:none}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.18em}
+    nav{display:flex;gap:22px;align-items:center;font-size:12px;font-weight:700;color:#dedbe3}nav a:hover{color:var(--pink)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--pink);color:#160811;padding:12px 19px;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.04em;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#ff80b6;transform:translateY(-2px)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 11px}
+    .hero{position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 45%,rgba(255,79,154,.18),transparent 36%),linear-gradient(115deg,#09090d 40%,#17101b)}
+    .hero:after{content:"";position:absolute;right:-100px;top:8%;width:560px;height:560px;border:2px solid rgba(255,79,154,.22);border-radius:50%;box-shadow:0 0 0 45px rgba(255,79,154,.035),0 0 0 100px rgba(255,79,154,.025)}
+    .hero-inner{position:relative;z-index:1;padding:90px 0;max-width:760px}.eyebrow{color:var(--pink);font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+    h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;line-height:.98;margin:0}
+    h1{font-size:clamp(58px,9vw,112px);letter-spacing:-.025em;margin:18px 0 22px}h1 span{color:var(--pink)}
+    .hero p{max-width:610px;color:#d0cbd5;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn.secondary{background:transparent;color:white;border:1px solid #77717e}.btn.secondary:hover{border-color:var(--pink);color:var(--pink)}
+    .hero-note{margin-top:42px;color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    section{padding:88px 0}.section-head{max-width:700px;margin-bottom:38px}.section-head h2{font-size:clamp(40px,6vw,64px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);padding:26px;border-radius:7px}.card .num{font-family:"Barlow Condensed";font-size:36px;color:var(--pink)}.card h3{font-size:27px;margin:8px 0 12px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.visual{min-height:390px;border:1px solid #4b263c;border-radius:8px;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(255,79,154,.22),transparent 50%),repeating-linear-gradient(0deg,transparent 0 47px,rgba(255,255,255,.045) 48px 49px),repeating-linear-gradient(90deg,transparent 0 47px,rgba(255,255,255,.045) 48px 49px),#15111a}
+    .visual:before{content:"";position:absolute;width:230px;height:230px;border:2px solid rgba(255,130,183,.65);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+    .visual:after{content:"TERRA ELITE";position:absolute;left:0;right:0;top:46%;text-align:center;font:900 clamp(28px,5vw,54px)/1 "Barlow Condensed";letter-spacing:.06em;color:rgba(255,255,255,.9)}
+    .split-copy h2{font-size:clamp(42px,5vw,62px);margin:12px 0 20px}.split-copy p{color:var(--muted)}
+    .values{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.pill{border:1px solid #4b3443;color:#ffd0e3;padding:8px 12px;border-radius:99px;font-size:11px;font-weight:700}
+    .impact{background:#100d14;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.impact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.impact-item{padding:24px;border-left:3px solid var(--pink);background:var(--panel)}
+    .impact-item strong{display:block;font:700 28px "Barlow Condensed";text-transform:uppercase}.impact-item span{font-size:13px;color:var(--muted)}
+    .needs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.need{display:flex;gap:14px;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.dot{width:10px;height:10px;background:var(--pink);border-radius:50%;margin-top:7px;flex:none}.need strong{display:block}.need span{font-size:13px;color:var(--muted)}
+    .partnership{background:linear-gradient(120deg,#26101e,#130f18 65%);border:1px solid #63304b;border-radius:8px;padding:42px}.partnership h2{font-size:clamp(40px,5vw,60px);margin:12px 0}.partnership p{max-width:740px;color:#d4cbd3}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}.contact-box{background:var(--panel);padding:26px;border:1px solid var(--line);border-radius:7px}.contact-box h3{font-size:28px;margin-bottom:12px}.contact-box p{color:var(--muted);font-size:14px}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .notice{font-size:11px;color:#a9a2ae;margin-top:18px}
+    @media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0d0b11;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:30px}.visual{min-height:290px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.hero{min-height:590px}.hero-inner{padding:72px 0}.hero p{font-size:15px}section{padding:65px 0}.grid,.impact-grid,.needs,.contact-grid{grid-template-columns:1fr}.card{padding:22px}.partnership{padding:28px 22px}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Terra Elite Basketball Academy home"><img class="brand-logo" src="terra-elite-logo.png" alt="Original Terra Elite Basketball Academy logo"><span>TERRA ELITE<small>BASKETBALL ACADEMY</small></span></a>
+  <nav id="nav"><a href="#about">ABOUT</a><a href="#programmes">PROGRAMMES</a><a href="#impact">IMPACT</a><a href="#partnerships">PARTNER WITH US</a><a href="#contact">CONTACT</a></nav>
+  <a class="nav-cta" href="#partnerships">SUPPORT OUR WORK</a><button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+  <div class="eyebrow">Youth basketball development · Kisumu, Kenya</div>
+  <h1>DEVELOPING<br><span>TALENT.</span><br>BUILDING CHAMPIONS.</h1>
+  <p>Creating opportunities for young people to learn basketball, grow in confidence and develop the discipline, teamwork and leadership skills that last beyond the court.</p>
+  <div class="hero-actions"><a class="btn" href="#partnerships">PARTNER WITH TERRA ELITE</a><a class="btn secondary" href="#about">DISCOVER OUR WORK</a></div>
+  <div class="hero-note">Community · Opportunity · Growth</div>
+</div></div></section>
+
+<section id="about"><div class="wrap split">
+  <div class="visual" role="img" aria-label="Terra Elite branded basketball court graphic"></div>
+  <div class="split-copy"><div class="eyebrow">Who we are</div><h2>A COMMUNITY BUILT THROUGH BASKETBALL.</h2>
+    <p>Terra Elite Basketball Academy is a community-driven youth basketball development initiative based in Kisumu, Kenya. We welcome boys and girls who are passionate about basketball and eager to learn, grow and compete.</p>
+    <p>Through structured training, mentorship, teamwork and competitive opportunities, we aim to nurture athletic ability while encouraging responsibility, confidence and positive values.</p>
+    <div class="values"><span class="pill">DISCIPLINE</span><span class="pill">TEAMWORK</span><span class="pill">RESPECT</span><span class="pill">INTEGRITY</span><span class="pill">OPPORTUNITY</span></div>
+  </div>
+</div></section>
+
+<section id="programmes" style="background:#0e0d13;border-block:1px solid var(--line)"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">What we do</div><h2>DEVELOPING THE WHOLE PLAYER.</h2><p>Our approach combines basketball learning with personal growth and meaningful opportunities to participate.</p></div>
+  <div class="grid">
+    <article class="card"><div class="num">01</div><h3>SKILLS & FUNDAMENTALS</h3><p>Progressive coaching in ball handling, passing, shooting, footwork, defence and game understanding.</p></article>
+    <article class="card"><div class="num">02</div><h3>BOYS & GIRLS DEVELOPMENT</h3><p>Welcoming training opportunities that encourage participation, confidence and continued development for all players.</p></article>
+    <article class="card"><div class="num">03</div><h3>COMPETITION & TEAMWORK</h3><p>Opportunities to apply skills in team settings, friendly games and organised competitions.</p></article>
+    <article class="card"><div class="num">04</div><h3>ATHLETIC DEVELOPMENT</h3><p>Age- and ability-appropriate movement, coordination, conditioning and injury-awareness practices.</p></article>
+    <article class="card"><div class="num">05</div><h3>MENTORSHIP & CHARACTER</h3><p>Reinforcing discipline, respect, communication, resilience and positive decision-making through sport.</p></article>
+    <article class="card"><div class="num">06</div><h3>COMMUNITY PARTICIPATION</h3><p>Building connections with families, schools and local stakeholders around youth sport and opportunity.</p></article>
+  </div>
+</div></section>
+
+<section id="impact"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Our journey</div><h2>PROGRESS ON AND OFF THE COURT.</h2><p>We are building a record of participation, development and competitive experience. The details below reflect milestones shared by the academy; additional evidence and dates can be added as records are organised.</p></div>
+  <div class="impact-grid">
+    <div class="impact-item"><strong>County-level experience</strong><span>Academy-connected teams have taken part in county 3x3 and 5x5 competitions.</span></div>
+    <div class="impact-item"><strong>Competitive progress</strong><span>Reported milestones include a county 5x5 semi-final and 3x3 regional participation.</span></div>
+  </div>
+  <p class="notice">We do not publish unverified player totals, performance statistics or impact claims. Measurable indicators will be added as attendance, participation and development records are maintained.</p>
+</div></section>
+
+<section id="partnerships"><div class="wrap"><div class="partnership">
+  <div class="eyebrow">Work with us</div><h2>HELP CREATE THE NEXT OPPORTUNITY.</h2>
+  <p>We welcome conversations with sponsors, foundations, NGOs, schools, sports organisations and individuals who believe in the power of sport to support young people.</p>
+  <p>Potential areas of collaboration include basketball equipment, safe and accessible playing spaces, coaching and training resources, transport to competitions, player welfare and programme support.</p>
+  <a class="btn" href="mailto:terraelitebasketball@gmail.com?subject=Terra%20Elite%20Partnership%20Enquiry">DISCUSS A PARTNERSHIP</a>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Get in touch</div><h2>LET'S BUILD SOMETHING MEANINGFUL.</h2><p>Connect with Terra Elite Basketball Academy to explore participation, collaboration or support.</p></div>
+  
+<div class="contact-grid">
+    <div class="contact-box">
+        <h3>CONTACT THE ACADEMY</h3>
+
+        <p><strong>Email</strong><br>
+        <a href="mailto:terraelitebasketball@gmail.com">terraelitebasketball@gmail.com</a></p>
+
+        <p><strong>WhatsApp</strong><br>
+        <a href="https://wa.me/254795661622" target="_blank" rel="noopener">
+        Chat with us on WhatsApp</a></p>
+
+        <p><strong>Instagram</strong><br>
+        <a href="https://www.instagram.com/terraelite_sports/" target="_blank" rel="noopener">
+        @terra_elite_sports</a></p>
+
+        <p><strong>Location</strong><br>Kisumu, Kenya</p>
+    </div>
+</div>
+
+    <div class="contact-box"><h3>OUR COMMITMENT</h3><p>We are committed to creating a positive, respectful and supportive sporting environment. We recognise that child safeguarding, player welfare and responsible coaching must remain central to our work.</p><p><strong>Terra Elite Basketball Academy</strong><br>Developing Talent. Building Champions.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Terra Elite Basketball Academy</span><span>Kisumu, Kenya · Developing Talent. Building Champions.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+  document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body></html>
